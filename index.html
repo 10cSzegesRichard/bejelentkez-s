@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bejelentkezés / Regisztráció</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="form-toggle">
+      <button id="loginBtn">Bejelentkezés</button>
+      <button id="registerBtn">Regisztráció</button>
+    </div>
+
+    <form id="loginForm" class="form active">
+      <h2>Bejelentkezés</h2>
+      <input type="email" id="loginEmail" placeholder="Email" required />
+      <input type="password" id="loginPassword" placeholder="Jelszó" required />
+      <p class="error" id="loginError"></p>
+      <button type="submit">Bejelentkezés</button>
+    </form>
+
+    <form id="registerForm" class="form">
+      <h2>Regisztráció</h2>
+      <input type="email" id="registerEmail" placeholder="Email" required />
+      <input type="password" id="registerPassword1" placeholder="Jelszó" required />
+      <input type="password" id="registerPassword2" placeholder="Jelszó ismét" required />
+      <p class="error" id="registerError"></p>
+      <button type="submit">Regisztráció</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
